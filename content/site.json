@@ -17,10 +17,10 @@
     "secondaryHref": "https://github.com/ethereal-kardia"
   },
   "emblem": {
-    "image": "assets/images/kardia-emblem.webp",
-    "width": 256,
-    "height": 256,
-    "alt": "Ethereal Cafe の窓辺に佇むカルディアのエンブレム"
+    "image": "assets/images/ethereal-emblem.svg",
+    "width": 32,
+    "height": 32,
+    "alt": "Ethereal の葉の紋章ロゴ"
   },
   "scrollCue": "カウンターの奥へ",
   "nav": [
