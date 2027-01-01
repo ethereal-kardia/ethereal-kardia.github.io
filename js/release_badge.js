@@ -59,7 +59,7 @@ function writeCache(key, tag) {
 }
 
 function attachBadge(toolId, tag) {
-  const badges = document.querySelector(`.tool-card[data-tool-id="${toolId}"] .tool-media-badges`);
+  const badges = document.querySelector(`.tool-card[data-tool-id="${toolId}"] .tool-badges`);
   if (!badges || badges.querySelector('.release-badge')) return;
   const badge = document.createElement('span');
   badge.className = 'release-badge';

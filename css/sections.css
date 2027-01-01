@@ -67,7 +67,7 @@
   inset: 0;
   background:
     linear-gradient(95deg, rgba(11, 15, 23, 0.92) 0%, rgba(11, 15, 23, 0.72) 48%, rgba(11, 15, 23, 0.28) 100%),
-    linear-gradient(180deg, rgba(11, 15, 23, 0.35) 0%, rgba(11, 15, 23, 0.12) 55%, var(--bg-canvas) 100%);
+    linear-gradient(180deg, var(--bg-canvas) 0%, rgba(11, 15, 23, 0.24) 11%, rgba(11, 15, 23, 0.1) 52%, rgba(11, 15, 23, 0.24) 89%, var(--bg-canvas) 100%);
 }
 
 .hero-content {
@@ -120,7 +120,7 @@
 }
 
 /* --- Section act hooks (JS scroll-spy targets; shell shared via .section) --- */
-.section-tools { padding-top: 2.5rem; }
+.section-tools { padding-top: 2.75rem; padding-bottom: 4rem; }
 
 /* --- Grids --- */
 .tools-grid {

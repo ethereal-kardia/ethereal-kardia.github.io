@@ -14,10 +14,6 @@
         "自分のリズムに合わせて整えられる細やかなカスタマイズ"
       ],
       "icon": "assets/images/icon-launcher.webp",
-      "image": "assets/images/tool-launcher.webp",
-      "imageWidth": 800,
-      "imageHeight": 457,
-      "imageAlt": "Ethereal Launcher の画面を見せるカルディア",
       "repo": "ethereal-kardia/ethereal-launcher",
       "repoUrl": "https://github.com/ethereal-kardia/ethereal-launcher",
       "releaseUrl": "https://github.com/ethereal-kardia/ethereal-launcher/releases/latest"
@@ -34,10 +30,6 @@
         "重い専用ハードを持ち歩かずに出先で完結する作業空間"
       ],
       "icon": "assets/images/icon-lapdock.svg",
-      "image": "assets/images/tool-lapdock.webp",
-      "imageWidth": 800,
-      "imageHeight": 457,
-      "imageAlt": "スマートフォンを繋いで Ethereal Lapdock を使うカルディア",
       "repo": "ethereal-kardia/linux-lapdock",
       "repoUrl": "https://github.com/ethereal-kardia/linux-lapdock",
       "releaseUrl": "https://github.com/ethereal-kardia/linux-lapdock/releases/latest"
@@ -54,10 +46,6 @@
         "ローカル環境との橋渡しをシンプルに保つ軽量設計"
       ],
       "icon": "assets/images/icon-agent-inbox.webp",
-      "image": "assets/images/tool-agent-inbox.webp",
-      "imageWidth": 800,
-      "imageHeight": 457,
-      "imageAlt": "スマートフォンとノートPCを繋いで Agent Inbox を使うカルディア",
       "repo": "ethereal-kardia/agent-inbox",
       "repoUrl": "https://github.com/ethereal-kardia/agent-inbox",
       "releaseUrl": "https://github.com/ethereal-kardia/agent-inbox/releases/latest"
@@ -73,10 +61,6 @@
         "ショートカット操作による軽快なウィンドウスナップ"
       ],
       "icon": "assets/images/icon-lapdock.svg",
-      "image": "assets/images/world-cafe-kardia.webp",
-      "imageWidth": 800,
-      "imageHeight": 457,
-      "imageAlt": "Ethereal Window",
       "repo": "ethereal-kardia/ethereal-window",
       "repoUrl": "https://github.com/ethereal-kardia/ethereal-window",
       "releaseUrl": "https://github.com/ethereal-kardia/ethereal-window/releases/latest"

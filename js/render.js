@@ -135,35 +135,26 @@ function buildToolCard(item) {
   const card = makeEl('article', 'tool-card');
   card.dataset.toolId = item.id;
 
-  const thumb = makeEl('img', 'tool-thumb');
-  thumb.src = item.image;
-  thumb.width = item.imageWidth;
-  thumb.height = item.imageHeight;
-  thumb.alt = item.imageAlt;
-  thumb.loading = 'lazy';
-  thumb.decoding = 'async';
-
-  const category = makeEl('span', 'tool-category', item.category);
-  const badges = makeEl('div', 'tool-media-badges');
-  badges.appendChild(category);
-
-  const media = makeEl('div', 'tool-media');
-  media.append(thumb, badges);
-
   const icon = makeEl('img', 'tool-icon');
   icon.src = item.icon;
-  icon.width = 44;
-  icon.height = 44;
+  icon.width = 48;
+  icon.height = 48;
   icon.alt = '';
   icon.loading = 'lazy';
   icon.decoding = 'async';
 
+  const category = makeEl('span', 'tool-category', item.category);
   const name = makeEl('h3', 'tool-name', item.name);
   const headText = makeEl('div', 'tool-head-text');
-  headText.appendChild(name);
+  headText.append(category, name);
 
   const head = makeEl('div', 'tool-head');
   head.append(icon, headText);
+
+  const badges = makeEl('div', 'tool-badges');
+
+  const top = makeEl('div', 'tool-card-top');
+  top.append(head, badges);
 
   const highlights = makeEl('ul', 'tool-highlights');
   (item.highlights || []).forEach((text) => highlights.appendChild(makeEl('li', null, text)));
@@ -174,10 +165,7 @@ function buildToolCard(item) {
     buildToolLink('btn-card-ghost', 'GitHub', item.repoUrl),
   );
 
-  const body = makeEl('div', 'tool-body');
-  body.append(head, makeEl('p', 'tool-summary', item.summary), highlights, links);
-
-  card.append(media, body);
+  card.append(top, makeEl('p', 'tool-summary', item.summary), highlights, links);
   return card;
 }
 
