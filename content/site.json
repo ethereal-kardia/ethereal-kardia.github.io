@@ -1,16 +1,16 @@
 {
   "brand": "Ethereal",
-  "title": "Ethereal — 要塞を後ろに隠して、丸腰で出かける。",
+  "title": "Ethereal — 重たいことはカフェに置いて、身軽に出かける。",
   "description": "深夜の Ethereal Cafe と、おでかけのポケットに収まる静かな道具たち。",
-  "taglineJa": "要塞を後ろに隠して、丸腰で出かける。",
-  "taglineEn": "A borrowed fortress behind the café. Empty hands ahead.",
-  "entranceLead": "重たい仕組みはカフェの裏手に預けたまま、スマホひとつでふらっと外へ出るための、静かで軽い道具たちを並べています。",
+  "taglineJa": "重たいことはカフェに置いて、身軽に出かける。",
+  "taglineEn": "Leave the heavy lifting at the café. Step out light.",
+  "entranceLead": "Ethereal Cafe のカウンターから、スマホひとつでふらっと外へ出るための軽くて静かな道具だけを並べています。",
   "hero": {
     "eyebrow": "ETHEREAL CAFE — TOOLS & WORLD",
-    "image": "assets/images/cafe-hero.webp",
+    "image": "assets/images/cafe-hero-v2.webp",
     "width": 1600,
     "height": 914,
-    "alt": "深夜の Ethereal Cafe。木製カウンターの琥珀色のランタンと書架、窓の向こうに浮かぶ塔のシルエット",
+    "alt": "温かな琥珀色のペンダントライトが灯る Ethereal Cafe の木製カウンター、コーヒーとベリータルト、奥の書架とアンティーク時計",
     "primaryCta": "道具棚を見る",
     "primaryHref": "#tools",
     "secondaryCta": "GitHub",
@@ -30,12 +30,12 @@
   ],
   "world": {
     "sectionTitle": "World",
-    "sectionLead": "深夜の書架と、借り物の要塞。",
+    "sectionLead": "温かな灯りと、静かな書架のカフェ。",
     "title": "Ethereal Cafe",
     "paragraphs": [
-      "深夜の Ethereal Cafe の裏手には、本来なら引き籠ってしまいそうな塔も、静かな図書館も、要塞めいた仕組みも隠れている。",
-      "けれど、どれも自分の所有物というより、ほんの少し借りて使わせてもらっているだけのもの。だから閉じ籠ることもなく、なぜかいつも丸腰のまま、ふらっと外へ出かけてしまう。",
-      "書架の片隅に佇むカルディアのそばには、そんなおでかけに持ち出すための、軽くて静かな道具だけが並んでいる。"
+      "Ethereal Cafe の奥には、静かな書架と、日々の作業を支えてくれる大がかりな仕組みがひっそりと収まっている。",
+      "けれど、どれも重く抱え込むものではなく、必要なときだけ少し借りて使うような距離感。だから閉じ籠ることもなく、いつも身軽なままふらっと外へ出かけてしまう。",
+      "書架の片隅に佇むカルディアのそばには、そんなおでかけのポケットに収まる、軽くて静かな道具だけが並んでいる。"
     ],
     "cafeImage": "assets/images/world-cafe-kardia.webp",
     "cafeImageWidth": 800,
