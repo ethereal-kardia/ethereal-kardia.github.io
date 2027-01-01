@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ethereal — 要塞を後ろに隠して、丸腰で出かける。</title>
+  <meta name="description" content="深夜の Ethereal Cafe と、おでかけのポケットに収まる静かな道具たち。">
+  <meta name="theme-color" content="#0b0f17">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へ移動</a>
+
+  <header class="site-header">
+    <a class="brand-mark" href="#entrance" id="brand-name">Ethereal</a>
+    <nav class="site-nav" aria-label="Primary" id="site-nav">
+      <a href="#entrance">Entrance</a>
+      <a href="#philosophy">Philosophy</a>
+      <a href="#tools">Tools</a>
+      <a href="#world">World</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div class="fallback-notice" id="fallback-notice" role="status" hidden></div>
+
+    <section id="entrance" class="section section-entrance">
+      <div class="lantern-glow" aria-hidden="true"></div>
+      <div class="emblem-frame">
+        <img id="entrance-emblem" src="assets/images/kardia-emblem.webp" width="256" height="256" alt="Ethereal Cafe の窓辺に佇むカルディアのエンブレム" decoding="async">
+      </div>
+      <h1 id="entrance-brand" class="hero-title">Ethereal</h1>
+      <p id="tagline-ja" class="tagline-ja">要塞を後ろに隠して、丸腰で出かける。</p>
+      <p id="tagline-en" class="tagline-en">A borrowed fortress behind the café. Empty hands ahead.</p>
+      <p id="entrance-lead" class="entrance-lead">重たい仕組みはカフェの裏手に預けたまま、スマホひとつでふらっと外へ出るための、静かで軽い道具たちを並べています。</p>
+      <a id="scroll-cue" class="scroll-cue" href="#philosophy">カウンターの奥へ</a>
+    </section>
+
+    <section id="philosophy" class="section section-philosophy" data-reveal>
+      <header class="section-header">
+        <h2 id="philosophy-title" class="section-title">Philosophy</h2>
+        <p id="philosophy-lead" class="section-lead">カウンターの隅に置かれたノートから。</p>
+      </header>
+      <ol id="philosophy-list" class="philosophy-grid">
+        <li class="philosophy-card" data-id="borrowed">
+          <span class="philosophy-number">01</span>
+          <h3 class="philosophy-title">借り物のように軽く</h3>
+          <p class="philosophy-title-en">Light as Borrowed</p>
+          <p class="philosophy-body">塔も図書館も裏手に隠してあるけれど、重く抱え込まない。過剰な所有にも、誰かの決めた枠にも縛られない。</p>
+        </li>
+        <li class="philosophy-card" data-id="empty-handed">
+          <span class="philosophy-number">02</span>
+          <h3 class="philosophy-title">丸腰で出かける</h3>
+          <p class="philosophy-title-en">Step Out Empty-Handed</p>
+          <p class="philosophy-body">大仰な仕組みはカフェの裏手に預けたまま、手元はスマホひとつで完結する身軽さに削ぎ落とす。</p>
+        </li>
+        <li class="philosophy-card" data-id="stay-ethereal">
+          <span class="philosophy-number">03</span>
+          <h3 class="philosophy-title">空気のように透明に</h3>
+          <p class="philosophy-title-en">Stay Ethereal</p>
+          <p class="philosophy-body">主張しすぎず、邪魔をせず、毎日使って存在を忘れるくらい静かに手になじむ道具だけをつくる。</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="tools" class="section section-tools" data-reveal>
+      <header class="section-header">
+        <h2 id="tools-title" class="section-title">Tools</h2>
+        <p id="tools-lead" class="section-lead">おでかけのポケットに収まる、静かな道具棚。</p>
+      </header>
+      <div id="tools-grid" class="tools-grid">
+        <article class="tool-card" data-tool-id="ethereal-launcher">
+          <p class="tool-category">Android Home</p>
+          <h3 class="tool-name">Ethereal Launcher</h3>
+          <p class="tool-summary">静かで高密度なホーム画面を自分の手になじませるための Android ランチャー。</p>
+          <ul class="tool-highlights">
+            <li>片手で迷わず届く静かなグリッドと整理されたレイアウト</li>
+            <li>日常の動線を邪魔しない軽快な立ち上がり</li>
+            <li>自分のリズムに合わせて整えられる細やかなカスタマイズ</li>
+          </ul>
+          <div class="tool-links">
+            <a class="tool-link" href="https://github.com/ethereal-kardia/ethereal-launcher">リポジトリ</a>
+            <a class="tool-link" href="https://github.com/ethereal-kardia/ethereal-launcher/releases/latest">リリース</a>
+          </div>
+        </article>
+        <article class="tool-card" data-tool-id="linux-lapdock">
+          <p class="tool-category">Linux Desktop Bridge</p>
+          <h3 class="tool-name">Ethereal Lapdock</h3>
+          <p class="tool-summary">手元のスマートフォンをそのまま Linux 上の身軽なデスクトップ環境に変えるソフトウェア・ラップドック。</p>
+          <ul class="tool-highlights">
+            <li>ケーブルやワイヤレス越しに手元の画面をデスクトップ化</li>
+            <li>キーボードとマウスを自然な操作感で統合</li>
+            <li>重い専用ハードを持ち歩かずに出先で完結する作業空間</li>
+          </ul>
+          <div class="tool-links">
+            <a class="tool-link" href="https://github.com/ethereal-kardia/linux-lapdock">リポジトリ</a>
+            <a class="tool-link" href="https://github.com/ethereal-kardia/linux-lapdock/releases/latest">リリース</a>
+          </div>
+        </article>
+        <article class="tool-card" data-tool-id="agent-inbox">
+          <p class="tool-category">Mobile Agent Bridge</p>
+          <h3 class="tool-name">Agent Inbox</h3>
+          <p class="tool-summary">カフェの裏手に置いた AI コーディングエージェントと、ポケットの中から静かにやり取りするためのモバイル受信箱。</p>
+          <ul class="tool-highlights">
+            <li>出先からでもエージェントの進捗確認と応答が完結</li>
+            <li>必要な通知だけを落ち着いて受け取れる受信箱 UI</li>
+            <li>ローカル環境との橋渡しをシンプルに保つ軽量設計</li>
+          </ul>
+          <div class="tool-links">
+            <a class="tool-link" href="https://github.com/ethereal-kardia/agent-inbox">リポジトリ</a>
+            <a class="tool-link" href="https://github.com/ethereal-kardia/agent-inbox/releases/latest">リリース</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="world" class="section section-world" data-reveal>
+      <header class="section-header">
+        <h2 id="world-title" class="section-title">World</h2>
+        <p id="world-lead" class="section-lead">深夜の書架と、借り物の要塞。</p>
+      </header>
+      <div class="world-layout">
+        <div class="world-story">
+          <h3 id="world-cafe-title">Ethereal Cafe</h3>
+          <div id="world-paragraphs" class="world-paragraphs">
+            <p>深夜の Ethereal Cafe の裏手には、本来なら引き籠ってしまいそうな塔も、静かな図書館も、要塞めいた仕組みも隠れている。</p>
+            <p>けれど、どれも自分の所有物というより、ほんの少し借りて使わせてもらっているだけのもの。だから閉じ籠ることもなく、なぜかいつも丸腰のまま、ふらっと外へ出かけてしまう。</p>
+            <p>書架の片隅に佇むカルディアのそばには、そんなおでかけに持ち出すための、軽くて静かな道具だけが並んでいる。</p>
+          </div>
+        </div>
+        <figure class="kardia-figure">
+          <img id="kardia-image" src="assets/images/kardia.webp" width="477" height="890" alt="深夜の書架に佇むカルディア" loading="lazy" decoding="async">
+          <figcaption class="kardia-caption">
+            <span id="kardia-name" class="kardia-name">カルディア</span>
+            <span id="kardia-role" class="kardia-role">特別書架の賢者</span>
+            <p id="kardia-note" class="kardia-note">深夜のカフェの奥、柔らかな琥珀色の灯りのもとで書架を守る案内役。出かける前のひとときに、必要な道具だけを静かに差し出してくれる。</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a id="footer-github" class="footer-github" href="https://github.com/ethereal-kardia">@ethereal-kardia</a>
+    <p id="footer-copyright" class="footer-copyright">© 2026 Ethereal. All tools are shared quietly on GitHub.</p>
+  </footer>
+</body>
+</html>

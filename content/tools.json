@@ -1,0 +1,65 @@
+{
+  "sectionTitle": "Tools",
+  "sectionLead": "おでかけのポケットに収まる、静かな道具棚。",
+  "items": [
+    {
+      "id": "ethereal-launcher",
+      "visible": true,
+      "name": "Ethereal Launcher",
+      "category": "Android Home",
+      "summary": "静かで高密度なホーム画面を自分の手になじませるための Android ランチャー。",
+      "highlights": [
+        "片手で迷わず届く静かなグリッドと整理されたレイアウト",
+        "日常の動線を邪魔しない軽快な立ち上がり",
+        "自分のリズムに合わせて整えられる細やかなカスタマイズ"
+      ],
+      "repo": "ethereal-kardia/ethereal-launcher",
+      "repoUrl": "https://github.com/ethereal-kardia/ethereal-launcher",
+      "releaseUrl": "https://github.com/ethereal-kardia/ethereal-launcher/releases/latest"
+    },
+    {
+      "id": "linux-lapdock",
+      "visible": true,
+      "name": "Ethereal Lapdock",
+      "category": "Linux Desktop Bridge",
+      "summary": "手元のスマートフォンをそのまま Linux 上の身軽なデスクトップ環境に変えるソフトウェア・ラップドック。",
+      "highlights": [
+        "ケーブルやワイヤレス越しに手元の画面をデスクトップ化",
+        "キーボードとマウスを自然な操作感で統合",
+        "重い専用ハードを持ち歩かずに出先で完結する作業空間"
+      ],
+      "repo": "ethereal-kardia/linux-lapdock",
+      "repoUrl": "https://github.com/ethereal-kardia/linux-lapdock",
+      "releaseUrl": "https://github.com/ethereal-kardia/linux-lapdock/releases/latest"
+    },
+    {
+      "id": "agent-inbox",
+      "visible": true,
+      "name": "Agent Inbox",
+      "category": "Mobile Agent Bridge",
+      "summary": "カフェの裏手に置いた AI コーディングエージェントと、ポケットの中から静かにやり取りするためのモバイル受信箱。",
+      "highlights": [
+        "出先からでもエージェントの進捗確認と応答が完結",
+        "必要な通知だけを落ち着いて受け取れる受信箱 UI",
+        "ローカル環境との橋渡しをシンプルに保つ軽量設計"
+      ],
+      "repo": "ethereal-kardia/agent-inbox",
+      "repoUrl": "https://github.com/ethereal-kardia/agent-inbox",
+      "releaseUrl": "https://github.com/ethereal-kardia/agent-inbox/releases/latest"
+    },
+    {
+      "id": "ethereal-window",
+      "visible": false,
+      "name": "Ethereal Window",
+      "category": "Android Window Utility",
+      "summary": "Android の画面向きやウィンドウ配置を静かに整えるための補助ユーティリティ。",
+      "highlights": [
+        "非 root 環境で動作する画面向きロック",
+        "ショートカット操作による軽快なウィンドウスナップ"
+      ],
+      "repo": "ethereal-kardia/ethereal-window",
+      "repoUrl": "https://github.com/ethereal-kardia/ethereal-window",
+      "releaseUrl": "https://github.com/ethereal-kardia/ethereal-window/releases/latest"
+    }
+  ]
+}

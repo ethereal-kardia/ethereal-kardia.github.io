@@ -1,0 +1,149 @@
+/* ==========================================================================
+   components.css — UI component details (header, nav, cards, badges,
+   figure, footer). Depends on: tokens.css, base.css, sections.css
+   ========================================================================== */
+
+/* --- Sticky header --- */
+.site-header {
+  position: sticky; top: 0; z-index: 50; height: var(--header-height);
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 0.5rem 1.25rem;
+  padding-inline: max(1.5rem, calc((100% - var(--container-max)) / 2 + 1.5rem));
+  background: rgba(11, 15, 23, 0.82);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.brand-mark {
+  font-family: var(--font-serif); font-size: 1.1rem;
+  letter-spacing: 0.12em; color: var(--accent-amber-soft);
+}
+
+.site-nav { display: flex; align-items: center; gap: 1.4rem; font-size: 0.875rem; }
+.site-nav a { color: var(--text-muted); transition: color var(--transition-base); }
+.site-nav a:hover, .site-nav a.is-active { color: var(--accent-amber-soft); }
+
+/* --- Fallback notice (shown only when JS data loading fails) --- */
+.fallback-notice {
+  padding: 0.75rem 1.5rem; font-size: 0.85rem; color: var(--text-muted);
+  text-align: center; border-bottom: 1px solid var(--border-hairline);
+}
+.fallback-notice[hidden] { display: none; }
+
+/* --- Scroll cue (pill link at the end of the entrance) --- */
+.scroll-cue {
+  margin-top: 1.6rem; display: inline-block;
+  padding: 0.55rem 1.5rem; border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-full); color: var(--text-muted);
+  font-size: 0.85rem; letter-spacing: 0.08em;
+  transition: color var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+}
+.scroll-cue:hover {
+  color: var(--accent-amber-soft); border-color: var(--border-strong);
+  box-shadow: 0 0 22px rgba(224, 164, 88, 0.18);
+}
+
+/* --- Philosophy cards (notebook-counter feel) --- */
+.philosophy-card {
+  position: relative; background: var(--bg-surface);
+  border: 1px solid var(--border-hairline); border-radius: var(--radius-md);
+  padding: 1.75rem 1.5rem 1.9rem; overflow: hidden;
+}
+.philosophy-card::before {
+  content: ""; position: absolute; top: 0; left: 1.5rem; right: 1.5rem; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent-amber), transparent);
+  opacity: 0.55;
+}
+.philosophy-number {
+  font-family: var(--font-mono); font-size: 0.8rem;
+  color: var(--accent-amber); letter-spacing: 0.1em;
+}
+.philosophy-title { margin-top: 0.6rem; font-size: 1.15rem; color: var(--text-primary); }
+.philosophy-title-en {
+  margin-top: 0.25rem; font-family: var(--font-mono); font-size: 0.72rem;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--accent-ice); opacity: 0.75;
+}
+.philosophy-body { margin-top: 0.9rem; font-size: 0.9rem; color: var(--text-muted); }
+
+/* --- Tool cards --- */
+.tool-card {
+  display: flex; flex-direction: column;
+  background: var(--bg-surface); border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg); padding: 1.6rem 1.5rem 1.5rem;
+  transition: border-color var(--transition-base), transform var(--transition-base), box-shadow var(--transition-base);
+}
+.tool-card:hover {
+  border-color: var(--border-strong); transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(7, 10, 16, 0.45);
+}
+
+/* top row: category + dynamic release badge */
+.tool-card-top {
+  display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;
+}
+.tool-category {
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--text-muted);
+}
+.release-badge {
+  font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-ice);
+  background: rgba(140, 180, 216, 0.10); border: 1px solid rgba(140, 180, 216, 0.28);
+  border-radius: var(--radius-full); padding: 0.15rem 0.65rem; white-space: nowrap;
+}
+
+.tool-name { margin-top: 0.7rem; font-size: 1.25rem; color: var(--text-primary); }
+.tool-summary { margin-top: 0.6rem; font-size: 0.9rem; color: var(--text-muted); }
+
+.tool-highlights {
+  list-style: none; margin: 1rem 0 0; padding-left: 1.1rem;
+  font-size: 0.875rem; color: var(--text-muted);
+}
+.tool-highlights li { position: relative; padding-left: 0.35rem; }
+.tool-highlights li + li { margin-top: 0.4rem; }
+.tool-highlights li::before {
+  content: ""; position: absolute; left: -0.9rem; top: 0.72em;
+  width: 5px; height: 5px; border-radius: 50%; background: var(--accent-amber);
+}
+
+/* links pinned to card bottom, >=44px tap target */
+.tool-links { margin-top: auto; padding-top: 1.4rem; display: flex; gap: 0.75rem; }
+.tool-link {
+  flex: 1; min-height: 44px;
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 0.5rem 0.9rem; background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+  color: var(--accent-amber-soft); font-size: 0.85rem; letter-spacing: 0.06em;
+  transition: background var(--transition-base), border-color var(--transition-base), color var(--transition-base);
+}
+.tool-link:hover {
+  background: rgba(224, 164, 88, 0.12);
+  border-color: var(--accent-amber); color: var(--accent-amber-soft);
+}
+
+/* --- Kardia figure --- */
+.kardia-figure {
+  margin: 0; background: var(--bg-surface);
+  border: 1px solid var(--border-hairline); border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.kardia-figure img { width: 100%; height: auto; object-fit: cover; }
+.kardia-caption { padding: 1.25rem 1.4rem; display: flex; flex-direction: column; gap: 0.2rem; }
+.kardia-name { font-family: var(--font-serif); font-size: 1.2rem; color: var(--text-primary); }
+.kardia-role { font-size: 0.78rem; letter-spacing: 0.1em; color: var(--accent-amber); }
+.kardia-note { margin-top: 0.55rem; font-size: 0.875rem; color: var(--text-muted); }
+
+/* --- Footer bits --- */
+.footer-github {
+  font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted);
+  transition: color var(--transition-base);
+}
+.footer-github:hover { color: var(--accent-amber-soft); }
+.footer-copyright { font-size: 0.78rem; color: var(--text-muted); opacity: 0.8; }
+
+@media (max-width: 600px) {
+  .site-header {
+    padding-inline: max(1.125rem, calc((100% - var(--container-max)) / 2 + 1.125rem));
+  }
+  .site-nav { gap: 1rem; font-size: 0.8rem; }
+}

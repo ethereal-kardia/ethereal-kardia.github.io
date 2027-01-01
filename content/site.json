@@ -1,0 +1,48 @@
+{
+  "brand": "Ethereal",
+  "title": "Ethereal — 要塞を後ろに隠して、丸腰で出かける。",
+  "description": "深夜の Ethereal Cafe と、おでかけのポケットに収まる静かな道具たち。",
+  "taglineJa": "要塞を後ろに隠して、丸腰で出かける。",
+  "taglineEn": "A borrowed fortress behind the café. Empty hands ahead.",
+  "entranceLead": "重たい仕組みはカフェの裏手に預けたまま、スマホひとつでふらっと外へ出るための、静かで軽い道具たちを並べています。",
+  "emblem": {
+    "image": "assets/images/kardia-emblem.webp",
+    "width": 256,
+    "height": 256,
+    "alt": "Ethereal Cafe の窓辺に佇むカルディアのエンブレム"
+  },
+  "scrollCue": "カウンターの奥へ",
+  "nav": [
+    { "href": "#entrance", "label": "Entrance" },
+    { "href": "#philosophy", "label": "Philosophy" },
+    { "href": "#tools", "label": "Tools" },
+    { "href": "#world", "label": "World" }
+  ],
+  "world": {
+    "sectionTitle": "World",
+    "sectionLead": "深夜の書架と、借り物の要塞。",
+    "title": "Ethereal Cafe",
+    "paragraphs": [
+      "深夜の Ethereal Cafe の裏手には、本来なら引き籠ってしまいそうな塔も、静かな図書館も、要塞めいた仕組みも隠れている。",
+      "けれど、どれも自分の所有物というより、ほんの少し借りて使わせてもらっているだけのもの。だから閉じ籠ることもなく、なぜかいつも丸腰のまま、ふらっと外へ出かけてしまう。",
+      "書架の片隅に佇むカルディアのそばには、そんなおでかけに持ち出すための、軽くて静かな道具だけが並んでいる。"
+    ],
+    "kardia": {
+      "name": "カルディア",
+      "nameEn": "Kardia",
+      "role": "特別書架の賢者",
+      "note": "深夜のカフェの奥、柔らかな琥珀色の灯りのもとで書架を守る案内役。出かける前のひとときに、必要な道具だけを静かに差し出してくれる。",
+      "image": "assets/images/kardia.webp",
+      "width": 477,
+      "height": 890,
+      "imageAlt": "深夜の書架に佇むカルディア"
+    }
+  },
+  "links": {
+    "github": "https://github.com/ethereal-kardia",
+    "githubLabel": "@ethereal-kardia"
+  },
+  "footer": {
+    "copyright": "© 2026 Ethereal. All tools are shared quietly on GitHub."
+  }
+}
