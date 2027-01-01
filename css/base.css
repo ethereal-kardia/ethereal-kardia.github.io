@@ -17,7 +17,7 @@ html {
 
 body {
   margin: 0;
-  background: radial-gradient(circle at 50% 0%, #141d2e 0%, var(--bg-canvas) 55%, var(--bg-canvas-deep) 100%);
+  background: var(--bg-canvas);
   color: var(--text-primary);
   font-family: var(--font-sans);
   line-height: 1.75;
@@ -66,7 +66,7 @@ a {
   padding: 0.6rem 1.1rem;
   background: var(--bg-surface-elevated);
   color: var(--accent-amber-soft);
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--border-amber);
   border-radius: 0 0 var(--radius-md) 0;
   font-size: 0.875rem;
   transition: transform var(--transition-base);

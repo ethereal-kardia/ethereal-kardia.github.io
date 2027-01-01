@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="lapdock-title">
+  <title id="lapdock-title">Ethereal Lapdock</title>
+  <defs>
+    <linearGradient id="lapdock-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102033"/>
+      <stop offset="1" stop-color="#1b2f4a"/>
+    </linearGradient>
+    <linearGradient id="lapdock-device" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6f2ff"/>
+      <stop offset="1" stop-color="#a9c9e6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="128" height="128" rx="28" fill="url(#lapdock-bg)"/>
+
+  <!-- Laptop -->
+  <rect x="19" y="22" width="56" height="38" rx="6" fill="url(#lapdock-device)"/>
+  <rect x="24" y="27" width="46" height="28" rx="3" fill="#152840"/>
+  <rect x="29" y="32" width="36" height="18" rx="3" fill="#8cb4d8"/>
+  <rect x="13" y="64" width="68" height="8" rx="4" fill="#8cb4d8"/>
+
+  <!-- Smartphone -->
+  <rect x="89" y="60" width="26" height="46" rx="6.5" fill="url(#lapdock-device)"/>
+  <rect x="92" y="64" width="20" height="33" rx="2" fill="#152840"/>
+  <rect x="98" y="99.5" width="8" height="2" rx="1" fill="#8cb4d8"/>
+
+  <!-- Amber connection cable -->
+  <path d="M47 73 C47 90 65 98 87 92" fill="none" stroke="#e0a458" stroke-width="8" stroke-linecap="round" opacity="0.22"/>
+  <path d="M47 73 C47 90 65 98 87 92" fill="none" stroke="#e0a458" stroke-width="4" stroke-linecap="round"/>
+</svg>

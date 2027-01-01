@@ -11,23 +11,29 @@ function makeEl(tag, className, text) {
   return node;
 }
 
+function setImgAttributes(img, src, width, height, alt) {
+  if (!img) return;
+  if (typeof src === 'string' && src !== '') img.src = src;
+  if (typeof width === 'number') img.width = width;
+  if (typeof height === 'number') img.height = height;
+  if (typeof alt === 'string') img.alt = alt;
+}
+
+function setLink(id, label, href) {
+  const node = document.getElementById(id);
+  if (!node) return;
+  if (typeof label === 'string' && label !== '') node.textContent = label;
+  if (typeof href === 'string' && href !== '') node.href = href;
+}
+
 export function renderSite(site) {
   document.title = site.title;
 
   setText('brand-name', site.brand);
-  setText('entrance-brand', site.brand);
-  setText('tagline-ja', site.taglineJa);
-  setText('tagline-en', site.taglineEn);
-  setText('entrance-lead', site.entranceLead);
-  setText('scroll-cue', site.scrollCue);
-
-  const emblem = document.getElementById('entrance-emblem');
-  if (emblem && site.emblem) {
-    emblem.src = site.emblem.image;
-    emblem.width = site.emblem.width;
-    emblem.height = site.emblem.height;
-    emblem.alt = site.emblem.alt;
-  }
+  setImgAttributes(
+    document.getElementById('brand-emblem'),
+    site.emblem && site.emblem.image,
+  );
 
   const nav = document.getElementById('site-nav');
   if (nav && Array.isArray(site.nav)) {
@@ -37,6 +43,21 @@ export function renderSite(site) {
       return link;
     }));
   }
+
+  const hero = site.hero || {};
+  setImgAttributes(
+    document.getElementById('hero-image'),
+    hero.image,
+    hero.width,
+    hero.height,
+    hero.alt,
+  );
+  setText('hero-eyebrow', hero.eyebrow);
+  setText('tagline-ja', site.taglineJa);
+  setText('tagline-en', site.taglineEn);
+  setText('entrance-lead', site.entranceLead);
+  setLink('hero-primary-cta', hero.primaryCta, hero.primaryHref);
+  setLink('hero-secondary-cta', hero.secondaryCta, hero.secondaryHref);
 
   const world = site.world || {};
   setText('world-title', world.sectionTitle);
@@ -48,14 +69,22 @@ export function renderSite(site) {
     paragraphs.replaceChildren(...world.paragraphs.map((text) => makeEl('p', null, text)));
   }
 
+  setImgAttributes(
+    document.getElementById('world-cafe-image'),
+    world.cafeImage,
+    world.cafeImageWidth,
+    world.cafeImageHeight,
+    world.cafeImageAlt,
+  );
+
   const kardia = world.kardia || {};
-  const image = document.getElementById('kardia-image');
-  if (image) {
-    image.src = kardia.image;
-    image.width = kardia.width;
-    image.height = kardia.height;
-    image.alt = kardia.imageAlt;
-  }
+  setImgAttributes(
+    document.getElementById('kardia-image'),
+    kardia.image,
+    kardia.width,
+    kardia.height,
+    kardia.imageAlt,
+  );
   setText('kardia-name', kardia.name);
   setText('kardia-role', kardia.role);
   setText('kardia-note', kardia.note);
@@ -106,30 +135,54 @@ function buildToolCard(item) {
   const card = makeEl('article', 'tool-card');
   card.dataset.toolId = item.id;
 
-  const top = makeEl('div', 'tool-card-top');
-  top.appendChild(makeEl('p', 'tool-category', item.category));
+  const thumb = makeEl('img', 'tool-thumb');
+  thumb.src = item.image;
+  thumb.width = item.imageWidth;
+  thumb.height = item.imageHeight;
+  thumb.alt = item.imageAlt;
+  thumb.loading = 'lazy';
+  thumb.decoding = 'async';
+
+  const category = makeEl('span', 'tool-category', item.category);
+  const badges = makeEl('div', 'tool-media-badges');
+  badges.appendChild(category);
+
+  const media = makeEl('div', 'tool-media');
+  media.append(thumb, badges);
+
+  const icon = makeEl('img', 'tool-icon');
+  icon.src = item.icon;
+  icon.width = 44;
+  icon.height = 44;
+  icon.alt = '';
+  icon.loading = 'lazy';
+  icon.decoding = 'async';
+
+  const name = makeEl('h3', 'tool-name', item.name);
+  const headText = makeEl('div', 'tool-head-text');
+  headText.appendChild(name);
+
+  const head = makeEl('div', 'tool-head');
+  head.append(icon, headText);
 
   const highlights = makeEl('ul', 'tool-highlights');
   (item.highlights || []).forEach((text) => highlights.appendChild(makeEl('li', null, text)));
 
   const links = makeEl('div', 'tool-links');
   links.append(
-    buildToolLink('リポジトリ', item.repoUrl),
-    buildToolLink('リリース', item.releaseUrl),
+    buildToolLink('btn-card-primary', '最新リリース', item.releaseUrl),
+    buildToolLink('btn-card-ghost', 'GitHub', item.repoUrl),
   );
 
-  card.append(
-    top,
-    makeEl('h3', 'tool-name', item.name),
-    makeEl('p', 'tool-summary', item.summary),
-    highlights,
-    links,
-  );
+  const body = makeEl('div', 'tool-body');
+  body.append(head, makeEl('p', 'tool-summary', item.summary), highlights, links);
+
+  card.append(media, body);
   return card;
 }
 
-function buildToolLink(label, href) {
-  const link = makeEl('a', 'tool-link', label);
+function buildToolLink(variant, label, href) {
+  const link = makeEl('a', `btn ${variant}`, label);
   link.href = href;
   link.target = '_blank';
   link.rel = 'noopener noreferrer';

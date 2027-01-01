@@ -5,6 +5,17 @@
   "taglineJa": "要塞を後ろに隠して、丸腰で出かける。",
   "taglineEn": "A borrowed fortress behind the café. Empty hands ahead.",
   "entranceLead": "重たい仕組みはカフェの裏手に預けたまま、スマホひとつでふらっと外へ出るための、静かで軽い道具たちを並べています。",
+  "hero": {
+    "eyebrow": "ETHEREAL CAFE — TOOLS & WORLD",
+    "image": "assets/images/cafe-hero.webp",
+    "width": 1600,
+    "height": 914,
+    "alt": "深夜の Ethereal Cafe。木製カウンターの琥珀色のランタンと書架、窓の向こうに浮かぶ塔のシルエット",
+    "primaryCta": "道具棚を見る",
+    "primaryHref": "#tools",
+    "secondaryCta": "GitHub",
+    "secondaryHref": "https://github.com/ethereal-kardia"
+  },
   "emblem": {
     "image": "assets/images/kardia-emblem.webp",
     "width": 256,
@@ -13,9 +24,8 @@
   },
   "scrollCue": "カウンターの奥へ",
   "nav": [
-    { "href": "#entrance", "label": "Entrance" },
-    { "href": "#philosophy", "label": "Philosophy" },
     { "href": "#tools", "label": "Tools" },
+    { "href": "#philosophy", "label": "Philosophy" },
     { "href": "#world", "label": "World" }
   ],
   "world": {
@@ -27,6 +37,10 @@
       "けれど、どれも自分の所有物というより、ほんの少し借りて使わせてもらっているだけのもの。だから閉じ籠ることもなく、なぜかいつも丸腰のまま、ふらっと外へ出かけてしまう。",
       "書架の片隅に佇むカルディアのそばには、そんなおでかけに持ち出すための、軽くて静かな道具だけが並んでいる。"
     ],
+    "cafeImage": "assets/images/world-cafe-kardia.webp",
+    "cafeImageWidth": 800,
+    "cafeImageHeight": 457,
+    "cafeImageAlt": "書架の前でノートPCを開くカルディア",
     "kardia": {
       "name": "カルディア",
       "nameEn": "Kardia",

@@ -59,12 +59,10 @@ function writeCache(key, tag) {
 }
 
 function attachBadge(toolId, tag) {
-  const card = document.querySelector(`.tool-card[data-tool-id="${toolId}"]`);
-  if (!card) return;
-  const top = card.querySelector('.tool-card-top');
-  if (!top || top.querySelector('.release-badge')) return;
+  const badges = document.querySelector(`.tool-card[data-tool-id="${toolId}"] .tool-media-badges`);
+  if (!badges || badges.querySelector('.release-badge')) return;
   const badge = document.createElement('span');
   badge.className = 'release-badge';
   badge.textContent = tag;
-  top.appendChild(badge);
+  badges.appendChild(badge);
 }

@@ -1,5 +1,5 @@
 const REVEAL_SELECTOR = '[data-reveal]';
-const SECTION_IDS = ['entrance', 'philosophy', 'tools', 'world'];
+const SECTION_IDS = ['tools', 'philosophy', 'world'];
 
 export function initAmbient() {
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
